@@ -18,7 +18,7 @@ CABLE = ft2232
 
 ## 使用方法
 
-首先要安装 nix 版本的 openxc7
+首先要安装 nix 版本的 [openxc7](https://github.com/openXC7/toolchain-nix/)
 
 ```shell
 nix develop github:openxc7/toolchain-nix
